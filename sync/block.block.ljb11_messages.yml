@@ -1,0 +1,22 @@
+uuid: fe3d628f-bf27-4e52-85bd-a3e030f11ead
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - ljb11
+_core:
+  default_config_hash: 0krLXKaO1MbGloaUQNrsgCBlwvj5rka9-t6tctCbV18
+id: ljb11_messages
+theme: ljb11
+region: content
+weight: -7
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: Messages
+  label_display: '0'
+  provider: system
+visibility: {  }

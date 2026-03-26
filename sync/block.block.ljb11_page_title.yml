@@ -1,0 +1,20 @@
+uuid: cd44394d-8005-4a2d-b8fd-27522762a544
+langcode: en
+status: true
+dependencies:
+  theme:
+    - ljb11
+_core:
+  default_config_hash: Ugh9zgTMidSSH4qoGWw70xUcUgdyxHSx4rwJTFjyQCg
+id: ljb11_page_title
+theme: ljb11
+region: content
+weight: -6
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {  }

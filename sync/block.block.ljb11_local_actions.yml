@@ -1,0 +1,20 @@
+uuid: d08d2c18-a09b-458a-ae56-df4d385e4876
+langcode: en
+status: true
+dependencies:
+  theme:
+    - ljb11
+_core:
+  default_config_hash: 3ngT-ndzI3TyigfPgbIDad-Uc_bYbuOR-FPqrBAfRSY
+id: ljb11_local_actions
+theme: ljb11
+region: content
+weight: -2
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }

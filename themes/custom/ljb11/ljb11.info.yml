@@ -1,0 +1,27 @@
+name: 'Live Jukebox Band 11'
+type: theme
+description: 'Live Jukebox Band 11 subtheme based on Bootstrap 5 theme.'
+core_version_requirement: '^10.1 || ^11.0'
+'base theme': bootstrap5
+libraries:
+  - ljb11/global-styling
+  - ljb11/ios_fixed_bg
+ckeditor_stylesheets:
+  - css/style.css
+ckeditor5-stylesheets:
+  - css/ck5style.css
+regions:
+  header: Header
+  upper_cta: 'Upper CTA'
+  nav_branding: 'Navigation branding region'
+  nav_main: 'Main navigation region'
+  nav_additional: 'Additional navigation region (eg search form, social icons, etc)'
+  video_wallpaper: 'Video wallpaper'
+  home_content: 'Front page content'
+  content: 'Main content'
+  lower_cta: 'Lower CTA'
+  footer: Footer
+  hidden_blocks: 'Hidden blocks for TB Mega Menu'
+libraries-override:
+  bootstrap5/global-styling: false
+

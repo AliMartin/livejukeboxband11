@@ -1,0 +1,25 @@
+uuid: 35bff7aa-f633-4847-8a8a-8cb532008ba8
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - ljb11
+_core:
+  default_config_hash: KrbloDEYb9CAn5dqqLrHSUctFddNujV6Mo7czriibMo
+id: ljb11_branding
+theme: ljb11
+region: nav_branding
+weight: -6
+provider: null
+plugin: system_branding_block
+settings:
+  id: system_branding_block
+  label: 'Site branding'
+  label_display: '0'
+  provider: system
+  use_site_logo: true
+  use_site_name: true
+  use_site_slogan: false
+visibility: {  }

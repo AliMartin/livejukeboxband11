@@ -1,0 +1,136 @@
+footer {
+  background-color: rgba(0,0,0,0.6);
+  border-top: 1px solid rgba(255,255,255,0.25);
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  padding-top: 60px;
+  padding-bottom: 120px;
+  font-size: 14px;
+
+  .region-footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
+
+  /* Social media icons */
+  #footer-links {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    margin-bottom: 5px;
+
+    a {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 40px;
+      height: 40px;
+      border: 1px solid $white;
+      border-radius: 50%;
+      font-size: 19px;
+      color: $white;
+
+      &:hover,
+      &:focus {
+        border: 1px solid $orange;
+        color: $orange;
+        text-decoration: none;
+      }
+    }
+
+    span {
+      display: none;
+    }
+  }
+
+  #social-media-username {
+    font-size: 20px;
+    font-weight: 200;
+  }
+
+  /* Small print */
+  #block-ljb11-footertext {
+    .field--name-body > div {
+      margin-bottom: 10px;
+
+      &:last-of-type {
+        margin-bottom: 0;
+      }
+    }
+  }
+
+  /* Footer menu */
+  #block-ljb11-footermenu ul {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+
+    a {
+      padding: 0;
+      margin: 0 10px 5px 10px;
+
+      &:hover {
+        color: $orange;
+      }
+    }
+  }
+
+  /* Company logos */
+  #block-ljb11-companylogos {
+    img {
+      width: 120px;
+      height: auto;
+    }
+  }
+}
+
+
+/* Client strip */
+.client-strip-wrapper {
+  background-color: rgba(0,0,0,0.85);
+  border-top: 1px solid rgba(255,255,255,0.25);
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  padding-top: 45px;
+  padding-bottom: 45px;
+
+  #block-ljb11-views-block-logo-strip-block-1 {
+    padding: 0 10px;
+
+    h2 {
+      padding: 0;
+      margin: 0 auto 20px auto;
+      text-align: center;
+    }
+    .view-content {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 15px;
+      justify-content: center;
+      height: 45px;
+      overflow: hidden;
+
+      @media (min-width: 1200px) and (max-width: 1599px) {height: 105px;}
+      @media (min-width:  992px) and (max-width: 1199px) {height: 105px;}
+      @media (min-width:  768px) and (max-width:  991px) {height: 105px;}
+      @media                         (max-width:  991px) {height: 165px;}
+
+    }
+    img {
+      border-radius: 4px;
+    }
+  }
+}
+

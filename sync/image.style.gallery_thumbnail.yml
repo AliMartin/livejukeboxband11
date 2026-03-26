@@ -1,0 +1,7 @@
+uuid: f074e859-d4ad-4efc-a9a6-14446e698ea8
+langcode: en
+status: true
+dependencies: {  }
+name: gallery_thumbnail
+label: 'Gallery thumbnail'
+effects: {  }

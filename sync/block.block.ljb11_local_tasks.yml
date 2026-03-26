@@ -1,0 +1,22 @@
+uuid: 3cd3b3d2-0e83-4530-a61b-f2c3ac6f81bb
+langcode: en
+status: true
+dependencies:
+  theme:
+    - ljb11
+_core:
+  default_config_hash: Wsq2kUXGjaZV0gxGdtE0XDCqFZvlxgtwFFLUCOQn8hI
+id: ljb11_local_tasks
+theme: ljb11
+region: content
+weight: -4
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {  }

@@ -1,0 +1,22 @@
+uuid: d7792c9c-cdb0-4d50-9cdc-44b434110cb2
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - ljb11
+_core:
+  default_config_hash: rQkhD7_8K6yAoXuVGU3eU6Hpu6C2ENN5iyogU5NdDmw
+id: ljb11_powered_by_drupal
+theme: ljb11
+region: footer
+weight: 0
+provider: null
+plugin: system_powered_by_block
+settings:
+  id: system_powered_by_block
+  label: 'Powered by Drupal'
+  label_display: '0'
+  provider: system
+visibility: {  }

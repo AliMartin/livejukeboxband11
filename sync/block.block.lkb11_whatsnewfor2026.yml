@@ -1,0 +1,28 @@
+uuid: f3eb4731-b585-4545-b566-254839379038
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:7988aa49-63e7-4c49-ae50-70bba98bf2eb'
+  module:
+    - block_content
+    - system
+  theme:
+    - lkb11
+id: lkb11_whatsnewfor2026
+theme: lkb11
+region: home_content
+weight: -15
+provider: null
+plugin: 'block_content:7988aa49-63e7-4c49-ae50-70bba98bf2eb'
+settings:
+  id: 'block_content:7988aa49-63e7-4c49-ae50-70bba98bf2eb'
+  label: "What's new for 2026!"
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '<front>'

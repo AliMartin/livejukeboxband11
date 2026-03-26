@@ -1,0 +1,22 @@
+uuid: 7ba93d42-0595-4f53-8a1d-7016d5701412
+langcode: en
+status: true
+dependencies:
+  module:
+    - help
+  theme:
+    - ljb11
+_core:
+  default_config_hash: WZys3j4K6aLeA7Rj6q5VtyVw3IXKlNj3QKQjdkpCYTU
+id: ljb11_help
+theme: ljb11
+region: content
+weight: -3
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  label_display: '0'
+  provider: help
+visibility: {  }

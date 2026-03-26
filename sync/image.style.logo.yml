@@ -1,0 +1,7 @@
+uuid: d8878f86-71c9-47eb-ba53-1bce07305570
+langcode: en
+status: true
+dependencies: {  }
+name: logo
+label: 'Logo strip'
+effects: {  }
