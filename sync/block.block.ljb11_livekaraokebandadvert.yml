@@ -1,0 +1,23 @@
+uuid: 90fcd4be-b4c1-4e55-a502-3eceb687bc9d
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:12d34574-fc72-4fe9-845e-800a97f30705'
+  module:
+    - block_content
+  theme:
+    - ljb11
+id: ljb11_livekaraokebandadvert
+theme: ljb11
+region: home_content
+weight: 0
+provider: null
+plugin: 'block_content:12d34574-fc72-4fe9-845e-800a97f30705'
+settings:
+  id: 'block_content:12d34574-fc72-4fe9-845e-800a97f30705'
+  label: 'Do you want to sing with the band?'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility: {  }

@@ -8,8 +8,8 @@ id: front
 label: 'Front page'
 tags:
   canonical_url: '[site:url]'
-  description: 'Celebrating over a decade of entertainment, The Live Band Karaoke is the most popular rockaoke and bandeoke act in the UK where you are the star!'
+  description: 'The Live Jukebox Band is an interactive six-piece party band where your guests choose the songs by QR code and we perform them live throughout the night.'
   generator: 'Drupal 9 (http://drupal.org)'
-  keywords: 'live band karaoke, rockaoke, bandeoke, party band, wedding, corporate entertainment'
+  keywords: 'live jukebox band, interactive live band, live request band, wedding entertainment, corporate entertainment, festival band'
   rights: 'The Live Karaoke Band Limited'
   shortlink: '[site:url]'

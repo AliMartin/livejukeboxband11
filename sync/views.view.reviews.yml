@@ -1,6 +1,6 @@
 uuid: 350f4235-d202-4b99-99b0-00d9cc626a17
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - field.storage.node.body
@@ -823,7 +823,7 @@ display:
         title: Reviews
         description: null
         weight: -45
-        enabled: true
+        enabled: false
         expanded: false
         menu_name: menu-mmenu
         parent: ''

@@ -1,0 +1,25 @@
+uuid: 30245b09-aa4a-4e13-bc8b-d6b2a6b8462b
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.menu-footer-menu
+  module:
+    - system
+  theme:
+    - ljb11
+id: ljb11_footermenu
+theme: ljb11
+region: footer
+weight: -5
+provider: null
+plugin: 'system_menu_block:menu-footer-menu'
+settings:
+  id: 'system_menu_block:menu-footer-menu'
+  label: 'Footer Menu'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: null
+  expand_all_items: false
+visibility: {  }

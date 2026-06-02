@@ -1,0 +1,28 @@
+uuid: badec205-eba3-48b5-84d2-74d2dc17402f
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:b64480b8-49ba-46ea-8fb7-8a8cc393006b'
+  module:
+    - block_content
+    - system
+  theme:
+    - ljb11
+id: ljb11_homepagecontent
+theme: ljb11
+region: home_content
+weight: -10
+provider: null
+plugin: 'block_content:b64480b8-49ba-46ea-8fb7-8a8cc393006b'
+settings:
+  id: 'block_content:b64480b8-49ba-46ea-8fb7-8a8cc393006b'
+  label: 'Home page content'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '<front>'

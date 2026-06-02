@@ -1,0 +1,23 @@
+uuid: 420a38d2-a35c-4f11-b169-641f7e15a3e7
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:a1b3aeeb-db9c-4caf-a24c-14a8b76819f8'
+  module:
+    - block_content
+  theme:
+    - ljb11
+id: ljb11_companylogos
+theme: ljb11
+region: footer
+weight: -4
+provider: null
+plugin: 'block_content:a1b3aeeb-db9c-4caf-a24c-14a8b76819f8'
+settings:
+  id: 'block_content:a1b3aeeb-db9c-4caf-a24c-14a8b76819f8'
+  label: 'Company logos'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility: {  }

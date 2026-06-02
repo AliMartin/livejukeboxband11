@@ -1,0 +1,23 @@
+uuid: 0487f1cd-e67b-4e34-b7c4-a82eb258bfeb
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:4790e330-367d-4dc9-897d-3d74ee9a9e36'
+  module:
+    - block_content
+  theme:
+    - ljb11
+id: ljb11_calltoaction
+theme: ljb11
+region: upper_cta
+weight: 0
+provider: null
+plugin: 'block_content:4790e330-367d-4dc9-897d-3d74ee9a9e36'
+settings:
+  id: 'block_content:4790e330-367d-4dc9-897d-3d74ee9a9e36'
+  label: 'Call to action'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility: {  }

@@ -25,7 +25,7 @@ display:
     display_plugin: default
     position: 0
     display_options:
-      title: 'Rockaoke and bandeoke news'
+      title: 'Live Jukebox Band blog'
       fields:
         field_media_image:
           id: field_media_image
@@ -763,20 +763,19 @@ display:
           admin_label: ''
           plugin_id: text_custom
           empty: false
-          content: '<h1>Rockaoke and bandeoke news</h1>'
+          content: '<h1>Live Jukebox Band blog</h1>'
           tokenize: false
       display_extenders:
         metatag_display_extender:
           metatags:
             canonical_url: 'https://livekaraokeband.co.uk/news'
           tokenize: false
-      path: news
+      path: blog
       menu:
         type: normal
-        title: News
-        description: null
+        title: Blog
+        description: ''
         weight: -33
-        enabled: false
         expanded: false
         menu_name: menu-mmenu
         parent: ''

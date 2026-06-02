@@ -1,0 +1,29 @@
+uuid: cb1a7060-9c54-478e-93a3-fe3db2fc2059
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.show_banner_on_front_page
+  module:
+    - system
+    - views
+  theme:
+    - ljb11
+id: ljb11_views_block__show_banner_on_front_page_block_1
+theme: ljb11
+region: home_content
+weight: -11
+provider: null
+plugin: 'views_block:show_banner_on_front_page-block_1'
+settings:
+  id: 'views_block:show_banner_on_front_page-block_1'
+  label: ''
+  label_display: '0'
+  provider: views
+  views_label: ''
+  items_per_page: null
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '<front>'

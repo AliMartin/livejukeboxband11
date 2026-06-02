@@ -1,6 +1,6 @@
 uuid: cd44394d-8005-4a2d-b8fd-27522762a544
 langcode: en
-status: true
+status: false
 dependencies:
   theme:
     - ljb11
@@ -9,7 +9,7 @@ _core:
 id: ljb11_page_title
 theme: ljb11
 region: content
-weight: -6
+weight: -7
 provider: null
 plugin: page_title_block
 settings:

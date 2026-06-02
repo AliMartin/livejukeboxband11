@@ -7,8 +7,8 @@ _core:
 id: node
 label: Content
 tags:
-  keywords: 'live band karaoke, rockaoke, bandeoke, party band, wedding, corporate entertainment'
-  title: '[node:title] | [site:name]'
   canonical_url: '[node:url]'
-  rights: 'Hyperluminal Ltd'
   description: '[node:field_teaser]'
+  keywords: 'live jukebox band, interactive live band, live request band, wedding entertainment, corporate entertainment, festival band'
+  rights: 'Hyperluminal Ltd'
+  title: '[node:title] | [site:name]'

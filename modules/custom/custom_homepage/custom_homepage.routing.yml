@@ -2,6 +2,6 @@ custom_homepage.home:
   path: '/home'
   defaults:
     _controller: '\Drupal\custom_homepage\Controller\HomepageController::home'
-    _title: 'The most popular rockaoke and bandeoke band in the UK'
+    _title: 'A live jukebox band where your guests choose the songs'
   requirements:
     _access: 'TRUE'

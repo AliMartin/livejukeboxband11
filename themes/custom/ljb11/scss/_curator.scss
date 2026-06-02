@@ -34,7 +34,7 @@
         color: $white;
         text-decoration: underline;
         &:hover {
-          color: $yellow;
+          color: $orange;
           text-decoration: underline;
         }
       }
@@ -69,12 +69,12 @@
 
   .crt-load-more {
     color: inherit;
-    background-color: $yellow;
+    background-color: $orange;
     border-top-color: none;
     padding: 5px 15px;
     height: 38px;
     &:hover {
-      background-color: $orange;
+      background-color: $blue;
     }
   }
 }

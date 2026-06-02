@@ -78,9 +78,9 @@ elements: |-
       '#title': 'Which package are you most interested in?'
       '#description': '<p><a href="/prices" target="_blank">Click here</a> to open our pricing page in a new window, with all our packages and options for you to choose from.</p>'
       '#options':
-        samurai: 'Mustang (private parties up to 150 guests)'
-        shogun: 'Lincoln (corporate events up to 250 guests)'
-        emperor: 'Cadillac (premium events over 250 guests)'
+        standard: 'Standard (private parties up to 150 guests, from £2,395)'
+        plus: 'Plus (corporate events up to 250 guests, from £3,095)'
+        premium: 'Premium (premium events over 250 guests, from £3,495)'
         custom: Custom
       '#required': true
     details:
@@ -282,7 +282,7 @@ handlers:
     handler_id: email_confirmation
     label: 'Email confirmation'
     notes: ''
-    status: true
+    status: false
     conditions: {  }
     weight: 1
     settings:

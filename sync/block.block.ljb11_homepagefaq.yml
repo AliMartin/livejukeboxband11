@@ -1,0 +1,28 @@
+uuid: f6b70234-3acb-4e0e-8c4a-4f775b3329b4
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:fc857e9b-d61e-43da-b0a5-c8ddbad66a89'
+  module:
+    - block_content
+    - system
+  theme:
+    - ljb11
+id: ljb11_homepagefaq
+theme: ljb11
+region: home_content
+weight: -7
+provider: null
+plugin: 'block_content:fc857e9b-d61e-43da-b0a5-c8ddbad66a89'
+settings:
+  id: 'block_content:fc857e9b-d61e-43da-b0a5-c8ddbad66a89'
+  label: 'Pick the songs. Shape the night.'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '<front>'

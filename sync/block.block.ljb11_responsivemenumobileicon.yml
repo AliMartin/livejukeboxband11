@@ -1,0 +1,20 @@
+uuid: 50396cb2-d303-4663-800e-c3c85a482ddc
+langcode: en
+status: true
+dependencies:
+  module:
+    - responsive_menu
+  theme:
+    - ljb11
+id: ljb11_responsivemenumobileicon
+theme: ljb11
+region: nav_additional
+weight: 0
+provider: null
+plugin: responsive_menu_toggle
+settings:
+  id: responsive_menu_toggle
+  label: 'Responsive menu mobile icon'
+  label_display: '0'
+  provider: responsive_menu
+visibility: {  }

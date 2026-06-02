@@ -1,0 +1,28 @@
+uuid: c07910ba-caa7-4dd9-afe9-aa9d054656e0
+langcode: en
+status: false
+dependencies:
+  content:
+    - 'block_content:basic:63b6fbed-d5e0-4f74-8da0-4aa98d2f95a2'
+  module:
+    - block_content
+    - system
+  theme:
+    - ljb11
+id: ljb11_curatorfeed
+theme: ljb11
+region: home_content
+weight: 0
+provider: null
+plugin: 'block_content:63b6fbed-d5e0-4f74-8da0-4aa98d2f95a2'
+settings:
+  id: 'block_content:63b6fbed-d5e0-4f74-8da0-4aa98d2f95a2'
+  label: 'Follow us @thelivejukeboxband'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '<front>'

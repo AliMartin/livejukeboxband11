@@ -1,6 +1,6 @@
 uuid: 0cdf0aa9-062a-4ff8-8504-c4a3d8d7107e
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - field.storage.node.body

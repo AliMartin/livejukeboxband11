@@ -1,0 +1,23 @@
+uuid: 991a1950-cd53-4e80-892e-42de661b4167
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:588ecf89-4355-4f8a-a3c7-a4151b171bb4'
+  module:
+    - block_content
+  theme:
+    - ljb11
+id: ljb11_socialmediafooter
+theme: ljb11
+region: footer
+weight: -7
+provider: null
+plugin: 'block_content:588ecf89-4355-4f8a-a3c7-a4151b171bb4'
+settings:
+  id: 'block_content:588ecf89-4355-4f8a-a3c7-a4151b171bb4'
+  label: 'Follow us on social media'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility: {  }
