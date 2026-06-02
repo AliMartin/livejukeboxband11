@@ -16614,12 +16614,20 @@ body.show-is-live.path-frontpage #block-ljb11-views-block-show-banner-on-front-p
   background-color: inherit;
   padding: 0;
   outline: none;
+  text-decoration: none;
+}
+#block-ljb11-mainmenu .tbm-nav .tbm-link.level-1:hover,
+#block-ljb11-mainmenu .tbm-nav .tbm-link.level-1:hover:hover {
+  color: #fc510b;
 }
 @media (min-width: 768px) and (max-width: 991px) {
   #block-ljb11-mainmenu .tbm-nav .tbm-link.level-1,
   #block-ljb11-mainmenu .tbm-nav .tbm-link.level-1:hover {
     font-size: 16px;
   }
+}
+#block-ljb11-mainmenu .tbm-nav .tbm-item.level-1.active a, #block-ljb11-mainmenu .tbm-nav .media-library-view--widget .view-header a.tbm-item.level-1.is-active a, .media-library-view--widget .view-header #block-ljb11-mainmenu .tbm-nav a.tbm-item.level-1.is-active a {
+  color: #6ac5f4;
 }
 #block-ljb11-mainmenu .tbm-nav .tbm-submenu-toggle {
   display: flex;

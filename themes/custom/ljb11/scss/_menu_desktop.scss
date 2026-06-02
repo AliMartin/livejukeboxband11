@@ -28,10 +28,19 @@
       background-color: inherit;
       padding: 0;
       outline: none;
+      text-decoration: none;
+
+      &:hover {
+        color: $orange;
+      }
 
       @media (min-width: 768px) and (max-width: 991px) {
         font-size: 16px;
       }
+    }
+
+    .tbm-item.level-1.active a {
+      color: $blue;
     }
 
     .tbm-submenu-toggle {

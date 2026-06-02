@@ -15264,12 +15264,20 @@ a > .ck-content code {
   background-color: inherit;
   padding: 0;
   outline: none;
+  text-decoration: none;
+}
+.ck-content #block-ljb11-mainmenu .tbm-nav .tbm-link.level-1:hover,
+.ck-content #block-ljb11-mainmenu .tbm-nav .tbm-link.level-1:hover:hover {
+  color: #fc510b;
 }
 @media (min-width: 768px) and (max-width: 991px) {
   .ck-content #block-ljb11-mainmenu .tbm-nav .tbm-link.level-1,
   .ck-content #block-ljb11-mainmenu .tbm-nav .tbm-link.level-1:hover {
     font-size: 16px;
   }
+}
+.ck-content #block-ljb11-mainmenu .tbm-nav .tbm-item.level-1.active a, .ck-content #block-ljb11-mainmenu .tbm-nav .media-library-view--widget .view-header a.tbm-item.level-1.is-active a, .ck-content .media-library-view--widget .view-header #block-ljb11-mainmenu .tbm-nav a.tbm-item.level-1.is-active a {
+  color: #6ac5f4;
 }
 .ck-content #block-ljb11-mainmenu .tbm-nav .tbm-submenu-toggle {
   display: flex;
