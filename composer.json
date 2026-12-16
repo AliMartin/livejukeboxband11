@@ -114,6 +114,9 @@
             }
         },
         "patches": {
+            "drupal/login_destination": {
+                "Drupal 11.5 toolbar service compatibility (3645784)": "patches/login_destination-drupal-11.5-toolbar.patch"
+            },
             "drupal/bg_image_formatter": {
                 "Drupal 11.4 ImageFormatter constructor fix": "https://www.drupal.org/files/issues/2026-07-03/bg_image_formatter-imageformatter-d11.4-fix.patch"
             }
